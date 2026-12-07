@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mohammed Yasein J – Computer Science student</title>
+<meta name="description" content="Portfolio of Mohammed Yasein J, a Computer Science and Engineering student in Chennai learning C++, Python, web basics and DSA.">
+<style>
+:root{--bg:#0a0d16;--bg2:#10152a;--ink:#eef0f8;--mute:#9aa3bd;--warm:#f4a652;--glow:rgba(244,166,82,.22);--line:rgba(255,255,255,.1);--card:#11172b;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="day"]{--bg:#f6f0e4;--bg2:#efe6d3;--ink:#1b1a22;--mute:#5b5868;--warm:#b8590c;--glow:rgba(244,166,82,.35);--line:rgba(0,0,0,.12);--card:#fffaf0;color-scheme:light}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Georgia,"Iowan Old Style",serif;transition:background .5s,color .5s}
+h1,h2,h3,nav,.sans{font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{max-width:980px;margin:auto;padding:12px 20px;display:flex;gap:18px;align-items:center;font-size:15px;overflow-x:auto}
+nav b{margin-right:auto;white-space:nowrap}
+nav a{color:var(--mute);text-decoration:none;white-space:nowrap}
+nav a:hover,nav a:focus-visible{color:var(--warm)}
+:focus-visible{outline:2px solid var(--warm);outline-offset:3px}
+main{max-width:980px;margin:auto;padding:0 20px}
+section{padding:72px 0 8px}
+h2{font-size:clamp(26px,4vw,36px);margin:0 0 6px;letter-spacing:-.01em}
+.sub{color:var(--mute);margin:0 0 28px}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center;min-height:78vh;padding-top:48px;position:relative}
+.hero::before{content:"";position:absolute;right:-5%;top:6%;width:70%;aspect-ratio:1;background:radial-gradient(circle,var(--glow),transparent 65%);pointer-events:none;transition:opacity .5s}
+.status{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:99px;padding:5px 14px;font-size:14px;color:var(--mute)}
+.dot{width:8px;height:8px;border-radius:50%;background:#58d6a0}
+h1{font-size:clamp(40px,8vw,76px);line-height:1.02;margin:18px 0 14px;letter-spacing:-.03em}
+h1 span{color:var(--warm)}
+.lead{font-size:19px;max-width:34em}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0}
+.btn{font-family:"Trebuchet MS",system-ui,sans-serif;font-weight:700;font-size:15px;padding:12px 20px;border-radius:10px;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:transparent;cursor:pointer}
+.btn.p{background:var(--warm);color:#1b1206;border-color:var(--warm)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;padding:0;list-style:none;margin:0}
+.chips li{font:13px "Trebuchet MS",system-ui,sans-serif;padding:4px 12px;border:1px solid var(--line);border-radius:6px;color:var(--mute)}
+.desk{position:relative;aspect-ratio:1/1.05;display:grid;place-items:center}
+.lamp{position:absolute;top:-8px;right:12%;width:2px;background:var(--mute);height:90px;border:0;padding:0;cursor:pointer}
+.lamp::after{content:"";position:absolute;left:-9px;bottom:-22px;width:20px;height:28px;border-radius:50% 50% 8px 8px;background:var(--warm);box-shadow:0 0 30px 8px var(--glow)}
+.lamp:active{height:104px}
+.lamp small{position:absolute;top:116px;left:50%;transform:translateX(-50%);font:11px sans-serif;color:var(--mute);letter-spacing:.1em}
+.screen{width:88%;border:1px solid var(--line);border-radius:12px;background:var(--card);box-shadow:0 20px 60px -20px var(--glow);overflow:hidden}
+.bar{display:flex;gap:6px;padding:10px 14px;background:var(--bg2);border-bottom:1px solid var(--line)}
+.bar i{width:10px;height:10px;border-radius:50%;background:var(--mute);opacity:.6}
+pre{margin:0;padding:18px;font:13.5px/1.7 Consolas,Menlo,monospace;color:var(--ink);overflow-x:auto}
+.k{color:var(--warm)}.s{color:#58d6a0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.stat b{display:block;font:700 38px "Trebuchet MS",sans-serif;color:var(--warm);line-height:1.1}
+.stat span{font-size:14px;color:var(--mute)}
+.cases{display:grid;gap:18px}
+.case{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--warm);border-radius:12px;padding:24px 26px}
+.case h3{margin:0 0 4px;font-size:22px}
+.case p{margin:10px 0 0}
+.case em{font:700 13px "Trebuchet MS",sans-serif;font-style:normal;color:var(--warm);margin-right:6px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.road{list-style:none;margin:0;padding:0 0 0 26px;border-left:2px dashed var(--line);display:grid;gap:22px}
+.road li{position:relative}
+.road li::before{content:"";position:absolute;left:-34px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--warm);box-shadow:0 0 0 4px var(--bg)}
+.road time{font:700 14px "Trebuchet MS",sans-serif;color:var(--warm)}
+.road h3{margin:0;font-size:19px}
+.road p{margin:2px 0 0;color:var(--mute);font-size:16px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.skills div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.skills h3{margin:0 0 6px;font-size:16px;color:var(--warm)}
+.skills p{margin:0;font-size:16px}
+.contact{display:grid;gap:0;max-width:560px}
+.contact div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.contact span{color:var(--mute)}
+.contact a{color:var(--ink)}
+footer{max-width:980px;margin:60px auto 0;padding:24px 20px 40px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:760px){.hero,.grid2{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.desk{display:none}.hero{min-height:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><nav>
+<b class="sans">Mohammed Yasein J</b>
+<a href="#about">About</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+</nav></header>
+<main>
+<section class="hero" id="top">
+<div>
+<span class="status sans"><i class="dot"></i> Open to fresher roles · Chennai, Tamil Nadu · <span id="clk">--:--</span></span>
+<h1>Hi, I’m <span>Yasein.</span></h1>
+<p class="lead">I’m a Computer Science and Engineering student who is building strong foundations in C++, Python and the web, one problem at a time.</p>
+<div class="btns">
+<a class="btn p" href="#work">See my work</a>
+<a class="btn" href="#contact">Get in touch</a>
+</div>
+<ul class="chips"><li>Python</li><li>C++</li><li>HTML</li><li>CSS</li><li>Data Science</li></ul>
+</div>
+<div class="desk" aria-hidden="false">
+<button class="lamp" id="lamp" aria-label="Toggle the lamp to switch between night and day theme"><small>PULL</small></button>
+<div class="screen">
+<div class="bar"><i></i><i></i><i></i></div>
+<pre><span class="k">const</span> yasein = {
+  role: <span class="s">"CSE student"</span>,
+  city: <span class="s">"Chennai"</span>,
+  stack: [<span class="s">"Python"</span>, <span class="s">"C++"</span>,
+          <span class="s">"HTML"</span>, <span class="s">"CSS"</span>],
+  learning: <span class="s">"DSA on LeetCode"</span>,
+  openTo: <span class="s">"fresher roles"</span>
+};</pre>
+</div>
+</div>
+</section>
+
+<section id="about">
+<h2>About me</h2>
+<p class="sub">From Cuddalore district, now studying in Chennai.</p>
+<p style="max-width:40em">My name is Mohammed Yasein, and I come from Cuddalore district. I’m pursuing Computer Science and Engineering. I have learned C++, Python, and web technologies like HTML and CSS. Right now I’m improving my C++ by solving LeetCode problems and learning Data Structures and Algorithms. I enjoy learning new technologies and building my technical skills.</p>
+<div class="stats" style="margin-top:28px">
+<div class="stat"><b>550</b><span>marks in Class 12</span></div>
+<div class="stat"><b>191</b><span>cutoff in Class 12</span></div>
+<div class="stat"><b>2</b><span>practical projects completed</span></div>
+<div class="stat"><b>DSA</b><span>regular LeetCode practice</span></div>
+</div>
+<p style="margin-top:28px"><strong class="sans">Education:</strong> B.E. Computer Science and Engineering, currently pursuing. Class 12: 550 marks, 191 cutoff.<br><strong class="sans">Experience:</strong> Fresher, no professional work experience yet.</p>
+</section>
+
+<section id="work">
+<h2>Case studies</h2>
+<p class="sub">Small builds that taught me something real.</p>
+<div class="cases">
+<article class="case">
+<h3>YouTube front page</h3>
+<p><em>Problem</em>Understanding how to create a structured webpage.</p>
+<p><em>What I did</em>Built a YouTube-style front page using HTML and CSS.</p>
+<p><em>Result</em>Gained hands-on experience in webpage structure and styling.</p>
+</article>
+<article class="case">
+<h3>Python calculator</h3>
+<p><em>Problem</em>Performing mathematical operations through a program.</p>
+<p><em>What I did</em>Created a calculator in Python.</p>
+<p><em>Result</em>Improved my programming logic and basic problem-solving skills.</p>
+</article>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<p class="sub">Two projects so far, with more on the way.</p>
+<div class="grid2">
+<div class="case"><h3>YouTube front page</h3><p>A webpage inspired by YouTube’s interface.</p><p class="sans" style="color:var(--mute);font-size:14px">HTML · CSS</p></div>
+<div class="case"><h3>Python calculator</h3><p>A basic calculator for mathematical operations.</p><p class="sans" style="color:var(--mute);font-size:14px">Python</p></div>
+</div>
+<p style="margin-top:18px">More code on <a href="https://github.com/yaseinofficial2026-gif" style="color:var(--warm)" target="_blank" rel="noopener">my GitHub profile</a>.</p>
+</section>
+
+<section id="journey">
+<h2>Journey</h2>
+<p class="sub">The road so far.</p>
+<ol class="road">
+<li><time>2025</time><h3>Class 12 completion</h3><p>Tamil Nadu. Scored 550 marks.</p></li>
+<li><time>2025</time><h3>Engineering admission</h3><p>College. Joined through counselling.</p></li>
+<li><time>2026</time><h3>C++ learning</h3><p>College. Started strengthening my programming skills.</p></li>
+<li><time>2026</time><h3>Python project</h3><p>College. Developed a calculator.</p></li>
+<li><time>2026</time><h3>Web development</h3><p>College. Created a YouTube front page.</p></li>
+<li><time>2026</time><h3>DSA practice</h3><p>Online. Practising LeetCode problems.</p></li>
+</ol>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<p class="sub">What I work with and what I’m growing into.</p>
+<div class="skills">
+<div><h3>Programming</h3><p>Python, C++</p></div>
+<div><h3>Frontend</h3><p>HTML, CSS</p></div>
+<div><h3>Data and analytics</h3><p>Data Science (career interest)</p></div>
+<div><h3>Problem solving</h3><p>LeetCode, logical thinking</p></div>
+<div><h3>Core skills</h3><p>Problem-solving, learning ability</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Let’s talk.</h2>
+<p class="sub">I’m a fresher looking for my first opportunity. Say hello.</p>
+<div class="contact sans">
+<div><span>Email</span><b id="mail">yaseinofficial2026</b></div>
+<div><span>LinkedIn</span><a href="https://www.linkedin.com/in/mohammed-yasein-705788407/" target="_blank" rel="noopener">mohammed-yasein</a></div>
+<div><span>GitHub</span><a href="https://github.com/yaseinofficial2026-gif" target="_blank" rel="noopener">yaseinofficial2026-gif</a></div>
+<div><span>Location</span><b>Chennai, Tamil Nadu</b></div>
+</div>
+</section>
+</main>
+<footer class="sans">© 2026 Mohammed Yasein J</footer>
+<script>
+(function(){
+var c=document.getElementById('clk');
+function t(){try{c.textContent=new Date().toLocaleTimeString('en-IN',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit'})+' IST'}catch(e){}}
+t();setInterval(t,30000);
+document.getElementById('lamp').addEventListener('click',function(){
+var r=document.documentElement;
+r.dataset.theme=r.dataset.theme==='day'?'night':'day';
+});
+})();
+</script>
+</body>
+</html>
